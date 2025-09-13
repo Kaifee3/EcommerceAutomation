@@ -1,0 +1,8 @@
+base\BaseTest.class
+pages\PaymentPage.class
+pages\ProductPage.class
+test\java\test\java\tests\AmazonE2ETest.class
+pages\LoginPage.class
+pages\CartPage.class
+pages\SearchPage.class
+tests\AmazonE2ETest.class
